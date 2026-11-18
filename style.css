@@ -5,3 +5,116 @@ html, body {
 canvas {
   display: block;
 }
+
+h1 {
+  font-family: "fayte-pixel-hard", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--fs-xxxl);
+}
+
+h2 {
+  font-family: "lores-22-serif", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: var(--fs-xl);
+}
+
+h3 {
+  font-family: "lores-21-serif", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--fs-lg);
+}
+
+p {
+  font-family: "neue-haas-grotesk-text", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--fs-base);
+}
+
+:root {
+    --fs-sm: clamp(0.8rem, 0.17vi + 0.76rem, 0.89rem);
+    --fs-base: clamp(1rem, 0.34vi + 0.91rem, 1.19rem);
+    --fs-md: clamp(1.25rem, 0.61vi + 1.1rem, 1.58rem);
+    --fs-lg: clamp(1.56rem, 1vi + 1.31rem, 2.11rem);
+    --fs-xl: clamp(1.95rem, 1.56vi + 1.56rem, 2.81rem);
+    --fs-xxl: clamp(2.44rem, 2.38vi + 1.85rem, 3.75rem);
+    --fs-xxxl: clamp(3.05rem, 3.54vi + 2.17rem, 5rem);
+}
+
+nav {
+  position: relative;
+  z-index: 2;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    overflow: hidden;
+    gap: 20px;
+    border: solid 3px black;
+    align-items: center;
+    background-color: white;
+    margin: none;
+}
+
+ul li {
+  float: right;
+  font-family: "lores-22-serif", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: var(--fs-lg);
+}
+
+a {
+    text-decoration: none;
+}
+
+ul li a {
+    display: block;
+    padding: 20px;
+    color: black;
+}
+
+ul li a:hover {
+  color: white;
+  font-family: "fayte-pixel-hard", sans-serif;
+  background-color: brown;
+  font-weight: 400;
+}
+
+.home {
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  text-align: center;
+  border: solid 2px black;
+  margin: 10rem;
+  margin-top: 5rem;
+  padding: 3rem;
+
+}
+
+.home h1 {
+    font-size: 15rem;
+    /* line-height: ; */
+}
+
+button {
+  background-color: brown;
+  color: white;
+  font-family: "lores-22-serif", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: var(--fs-lg);
+  padding: 1rem;
+  border: solid 2px black;
+  margin: 2rem;
+}
+
+button:hover {
+  background-color: white;
+  color: brown;
+}
