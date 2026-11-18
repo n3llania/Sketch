@@ -54,9 +54,8 @@ ul {
     padding: 0;
     overflow: hidden;
     gap: 20px;
-    border: solid 3px black;
     align-items: center;
-    background-color: white;
+    background-color: black;
     margin: none;
 }
 
@@ -75,7 +74,7 @@ a {
 ul li a {
     display: block;
     padding: 20px;
-    color: black;
+    color: white;
 }
 
 ul li a:hover {
@@ -88,9 +87,9 @@ ul li a:hover {
 .home {
   justify-content: center;
   align-items: center;
-  background-color: white;
+  background-color: black;
   text-align: center;
-  border: solid 2px black;
+  border: solid 2px white;
   margin: 10rem;
   margin-top: 5rem;
   padding: 3rem;
@@ -100,6 +99,20 @@ ul li a:hover {
 .home h1 {
     font-size: 15rem;
     /* line-height: ; */
+    color: white;
+    font-family: "lores-22-serif", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.home h1:hover {
+  font-family: "fayte-pixel-hard", sans-serif;
+  font-weight: 400;
+  font-style: normal
+}
+
+.home h2 {
+  color:white;
 }
 
 button {
@@ -110,7 +123,7 @@ button {
   font-style: normal;
   font-size: var(--fs-lg);
   padding: 1rem;
-  border: solid 2px black;
+  border: solid 2px white;
   margin: 2rem;
 }
 
