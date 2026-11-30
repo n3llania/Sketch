@@ -69,3 +69,9 @@ function keyTyped() {
     save("canvas.jpg");
   }
 }
+
+function keyTyped1() {
+  if (key == "p") {
+    saveGif('animation', 5)
+  }
+}

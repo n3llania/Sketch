@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="reset.css">
     <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
+    <link rel="icon" type="image/x-icon" href="Images/Brewnary_logo_light.png">
     <link rel="stylesheet" href="https://use.typekit.net/wcl0yjs.css">
     <link rel="stylesheet" href="https://use.typekit.net/wcl0yjs.css">
     <link rel="stylesheet" href="https://use.typekit.net/wcl0yjs.css">
@@ -14,11 +15,83 @@
 </head>
 <body>
     <nav>
-            <ul>
-                <li><a href="Home.html">Home</a></li>
+             <ul>
+                <a href="Home.html"><img class="nav-img" src="Images/Brewnary_logo_light.png"></a>
+                <li><a href="shop.html">Shop</a></li>
                 <li><a href="create.html">Create</a></li>
-                <li><a href="About.html">About</a></li>
+                <!-- <li><a href="About.html">About</a></li> -->
             </ul>
     </nav>
+    <main class="create-layout">
+        <section class="create-text">
+            <h1>Create you recipe!</h1>
+            <br>
+            <div class="sectionContainer">
+                    <h3>Choose your Base Style!</h3>
+                    <select class="dropdown" name="" id="base">
+                        <option value="none" selected disabled hidden>Select an Option</option>
+                        <option value="paleLager">Pale Lager</option>
+                        <option value="blondeAle">Blonde Ale</option>
+                        <option value="paleAle">Pale Ale/IPA</option>
+                        <option value="amberAle">Amber Ale</option>
+                        <option value="redAle">Red Ale</option>
+                        <option value="brownAle">Brown Ale</option>   
+                        <option value="porter">Porter</option>
+                        <option value="stout">Stout</option>
+                    </select>
+            </div>
+            <div class="sectionContainer">
+                <h3>Hops & Bitterness</h3>
+                <p>Hops</p>
+                <select class="dropdown" name="" id="hop">
+                    <option value="none">None</option>
+                    <option value="citrus">Citrus</option>
+                    <option value="pine">Pine</option>
+                    <option value="tropical">Tropical</option>
+                    <option value="floral">floral</option>
+                </select>
+                <p>IBU (International Bitterness Units)</p>
+                <div class="slidecontainer">
+                    <input class="slide" type="range" value="50" id="ibu">
+                    <p id="ibuValue"></p>
+                </div>
+            </div>
+            <div class="sectionContainer">
+                <h3>Yeast & Fermentation</h3>
+                <p>Yeast Category</p>
+                <p class="yellow" id="yeast"></p>
+                <!-- <select name="" id="yeast">Category
+                    <option value="ale">Ale</option>
+                    <option value="lager">Lager</option>
+                </select> -->
+                <p>Fermentation Temperature</p>
+                <div class="slidecontainer">
+                    <input class="slide" type="range" name="Ales" id="temp">
+                    <p id="tempValue"></p>
+                </div>
+            </div>
+            <div class="sectionContainer">
+                <h3>ABV & Body</h3>
+                <p>ABV (Alcohol By Volume)</p>
+                <div class="slidecontainer">
+                    <input class="slide" type="range" name="" id="abv" step=0.1>
+                    <p id="abvValue"></p>
+                </div>
+                 <p>Body</p>
+                <p class="yellow" id="body"></p>
+            </div>
+            <div class="sectionContainer">
+                <button class="button1" id="download-btn">
+                    Save Image
+                </button>
+            </div>
+        </section>
+
+        <div id="sketchHolder">
+
+        </div>
+        
+    </main>
+    <script src="create.js"></script>
 </body>
 </html>

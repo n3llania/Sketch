@@ -42,11 +42,42 @@ p {
     --fs-xl: clamp(1.95rem, 1.56vi + 1.56rem, 2.81rem);
     --fs-xxl: clamp(2.44rem, 2.38vi + 1.85rem, 3.75rem);
     --fs-xxxl: clamp(3.05rem, 3.54vi + 2.17rem, 5rem);
+    --brown: #552511;
+    --lightY: #fde97e;
+    --yellow: #ffce1a;
+    --orange:#fcb51f;
+    --gold: #b17f2e;
+    --red: #ee2324;
+    --blue:#3953a4;
+    --green: #6abd45;
+
+}
+
+.blue {
+  color: var(--blue);
+}
+
+.red {
+  color: var(--red);
+}
+
+.brown {
+  color: var(--brown);
+}
+
+.yellow {
+  color: var(--yellow);
 }
 
 nav {
   position: relative;
   z-index: 2;
+}
+
+ul .nav-img {
+  float: left;
+  width: 2rem;
+  margin: 1rem;  
 }
 
 ul {
@@ -55,7 +86,7 @@ ul {
     overflow: hidden;
     gap: 20px;
     align-items: center;
-    background-color: black;
+    background-color: var(--brown);
     margin: none;
 }
 
@@ -80,16 +111,16 @@ ul li a {
 ul li a:hover {
   color: white;
   font-family: "fayte-pixel-hard", sans-serif;
-  background-color: brown;
+  background-color: var(--gold);
   font-weight: 400;
 }
 
 .home {
   justify-content: center;
   align-items: center;
-  background-color: black;
+  background-color: var(--brown);
   text-align: center;
-  border: solid 2px white;
+  border: solid 2px var(--lightY);
   margin: 10rem;
   margin-top: 5rem;
   padding: 3rem;
@@ -105,29 +136,162 @@ ul li a:hover {
   font-style: normal;
 }
 
-.home h1:hover {
+/* .home h1:hover {
   font-family: "fayte-pixel-hard", sans-serif;
   font-weight: 400;
   font-style: normal
-}
+} */
 
 .home h2 {
-  color:white;
+  color:var(--lightY);
 }
 
 button {
-  background-color: brown;
-  color: white;
+  background-color: white;
+  color: var(--brown);
   font-family: "lores-22-serif", sans-serif;
   font-weight: 700;
   font-style: normal;
   font-size: var(--fs-lg);
   padding: 1rem;
-  border: solid 2px white;
+  border: solid 2px var(--brown);
   margin: 2rem;
 }
 
 button:hover {
+  background-color: var(--lightY);
+  color: var(--brown);
+}
+
+.create-layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+}
+
+.create-text {
+  margin: 1rem;
+  padding: 1rem;
+  border: 3px solid var(--brown);
+}
+
+.sectionContainer {
+  margin: 1rem;
+  padding: 1rem;
+}
+
+.sectionContainer p {
+  margin: .5rem;
+}
+
+.sectionContainer h3 {
+  margin-bottom: 1rem;
+}
+
+.dropdown
+.dropdown::picker(select) {
+  appearance: base-select;
+}
+
+.dropdown {
+  padding: .5rem;
+  margin-top: .5rem;
+  margin-bottom: .5rem;
+  border: 2px solid var(--brown);
+  font-family: "neue-haas-grotesk-text", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--fs-sm);
   background-color: white;
-  color: brown;
+  color: var(--brown);
+}
+
+.dropdown option {
+  font-family: "neue-haas-grotesk-text", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--fs-sm);
+  color: var(--brown);
+  cursor: pointer;
+}
+
+.dropdown option:hover {
+  background: var(--brown);
+  color: white;
+  cursor: pointer;
+}
+.slidecontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  color: var(--brown);
+  align-items: center;
+
+}
+.slide {
+  margin: .5rem;
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  background-color: white;
+  outline: none;
+  border-radius: none;
+  border: 2px solid var(--brown);
+  accent-color: var(--yellow);
+ }
+
+.slide::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background-color: var(--yellow);
+  cursor: pointer;
+  border: 2px solid var(--brown);
+ }
+
+.slide::-moz-range-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background-color: var(--yellow);
+  cursor: pointer;
+  border: 2px solid var(--brown);
+
+ }
+.back {
+  background-color: var(--brown);
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin: 3rem;
+  align-items: center;
+}
+
+.card {
+  background-color: var(--brown);
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: content-box;
+  height: auto;
+}
+
+.card h3 {
+  align-self: end;
+  margin: .5rem;
+  padding: .5rem;
+  color: white;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  align-items: center;
+}
+
+.card button {
+  margin-left: 1rem;
 }

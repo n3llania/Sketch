@@ -1,0 +1,130 @@
+[
+  {
+    "base": "paleLager",
+    "color": [
+      49,
+      62,
+      100
+    ],
+    "ibuMin": 20,
+    "ibuMax": 40,
+    "ibuValue": 30,
+    "body": "Light",
+    "yeast": "Lager",
+    "abvMin": 4,
+    "abvMax": 6,
+    "abvValue": 5
+  },
+  {
+    "base": "blondeAle",
+    "color": [
+      54,
+      100,
+      100
+    ],
+    "ibuMin": 20,
+    "ibuMax": 30,
+    "ibuValue": 25,
+    "body": "Light",
+    "yeast": "Ale",
+    "abvMin": 3.8,
+    "abvMax": 5.5,
+    "abvValue": 4.5
+  },
+  {
+    "base": "paleAle",
+    "color": [
+      48,
+      47,
+      100
+    ],
+    "ibuMin": 20,
+    "ibuMax": 45,
+    "ibuValue": 30,
+    "body": "Medium",
+    "yeast": "Ale",
+    "abvMin": 4,
+    "abvMax": 6.2,
+    "abvValue": 5
+  },
+  {
+    "base": "amberAle",
+    "color": [
+      39,
+      100,
+      100
+    ],
+    "ibuMin": 18,
+    "ibuMax": 28,
+    "ibuValue": 24,
+    "body": "Medium",
+    "yeast": "Ale",
+    "abvMin": 4.5,
+    "abvMax": 6.2,
+    "abvValue": 5
+  },
+  {
+    "base": "redAle",
+    "color": [
+      11,
+      100,
+      77
+    ],
+    "ibuMin": 15,
+    "ibuMax": 30,
+    "ibuValue": 25,
+    "body": "Medium",
+    "yeast": "Ale",
+    "abvMin": 4,
+    "abvMax": 6.2,
+    "abvValue": 5
+  },
+  {
+    "base": "brownAle",
+    "color": [
+      28,
+      100,
+      61
+    ],
+    "ibuMin": 20,
+    "ibuMax": 45,
+    "ibuValue": 32,
+    "body": "Medium",
+    "yeast": "Ale",
+    "abvMin": 4,
+    "abvMax": 6.3,
+    "abvValue": 5
+  },
+  {
+    "base": "porter",
+    "color": [
+      26,
+      100,
+      44
+    ],
+    "ibuMin": 20,
+    "ibuMax": 50,
+    "ibuValue": 35,
+    "body": "Medium",
+    "yeast": "Ale",
+    "abvMin": 4.5,
+    "abvMax": 12,
+    "abvValue": 6.6
+  },
+  {
+    "base": "stout",
+    "color": [
+      9,
+      100,
+      40
+    ],
+    "ibuMin": 30,
+    "ibuMax": 60,
+    "ibuValue": 45,
+    "body": "Rich",
+    "yeast": "Ale",
+    "abvMin": 3.8,
+    "abvMax": 8.9,
+    "abvValue": 6.6
+  }
+]
