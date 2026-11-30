@@ -92,10 +92,8 @@ function updateSliderFill(slider) {
 }
 
 sliders.forEach(slider => {
-  // Set the initial yellow fill on page load
   updateSliderFill(slider);
 
-  // Update the fill as the user drags the slider
   slider.addEventListener('input', () => updateSliderFill(slider));
 });
 
@@ -114,11 +112,10 @@ function setup() {
   canvas.parent('sketchHolder')
 //   canvas.position(0, 0);
 //   canvas.style('z-index', '-1');
-  pixelDensity(1); // Keeps animation smooth on Retina/4K screens
+  pixelDensity(1);
   colorMode(HSB);
   noStroke();
 
-  // Pre-build the 5 p5.Color objects once at startup
   for (let i = 0; i < PALETTE_DATA.length; i++) {
     let [h, s, b] = PALETTE_DATA[i];
     paletteColors.push(color(h, s, b));
@@ -151,7 +148,6 @@ function draw() {
       
       let check = floor(colNum2 * skipNum);
       
-      // Skip drawing white cells since background is already white
       if (check % 2 === 0) {
         continue;
       }
