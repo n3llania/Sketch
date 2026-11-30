@@ -7,7 +7,7 @@ let skipNum = 5;
 fetch("beer.json").then(response => response.json())
     .then(json => {
        beer = json
-       syncSliderReadouts();
+      //  syncSliderReadouts();
     })
 
 var PALETTE_DATA = [[47,62,100,],
